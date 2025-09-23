@@ -20,5 +20,5 @@ The unit tests compare against R output.
 
 ## References
 
-Kim, Taeho, George Luta, Matteo Bottai, Pierre Chausse, Gheorghe Doros, and Edsel A. Pena. 2023. “Maximum Agreement Linear Prediction via the Concordance Correlation Coefficient.” https://arxiv.org/abs/2304.04221.
+Taeho Kim, Pierre Chaussé, Matteo Bottai, Gheorghe Doros, Mihai Giurcanu, George Luta, Edsel A. Peña, 2025. “Maximum Agreement Linear Prediction.” https://arxiv.org/abs/2304.04221.
 
